@@ -6,3 +6,6 @@ Welcome to the blurts-server wiki!
 
 [![OSSAR](https://github.com/gilbertalgordo/blurts-server/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/blurts-server/actions/workflows/ossar.yml)
 
+[![Microsoft Defender For Devops](https://github.com/gilbertalgordo/blurts-server/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/blurts-server/actions/workflows/defender-for-devops.yml)
+
+
