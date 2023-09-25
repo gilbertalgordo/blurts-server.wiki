@@ -10,5 +10,9 @@ Welcome to the blurts-server wiki!
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/blurts-server/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/blurts-server/actions/workflows/msvc.yml)
 
+[![CRDA Scan](https://github.com/gilbertalgordo/blurts-server/actions/workflows/crda.yml/badge.svg)](https://github.com/gilbertalgordo/blurts-server/actions/workflows/crda.yml)
+
+
+
 
 
