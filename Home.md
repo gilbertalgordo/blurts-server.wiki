@@ -12,6 +12,9 @@ Welcome to the blurts-server wiki!
 
 [![CRDA Scan](https://github.com/gilbertalgordo/blurts-server/actions/workflows/crda.yml/badge.svg)](https://github.com/gilbertalgordo/blurts-server/actions/workflows/crda.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/blurts-server/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/blurts-server/actions/workflows/github-code-scanning/codeql)
+
+
 
 
 
